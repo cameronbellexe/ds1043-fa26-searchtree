@@ -1,4 +1,4 @@
 # searchtree - A Simple Binary Search Tree Object
 
 
-![searchtree class diagram][class_diagram.svg]
+![searchtree class diagram](class_diagram.png)
